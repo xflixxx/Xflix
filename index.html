@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XFLIX</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #1b1b1b;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  color: #e50914;
+  font-size: 30px;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+}
+.hero {
+  text-align: center;
+  padding: 70px 15px;
+  background: linear-gradient(135deg,#290909,#101010);
+}
+.hero h1 {
+  font-size: 38px;
+}
+.hero p {
+  color: #ccc;
+}
+.section {
+  padding: 25px 18px;
+  text-align: center;
+}
+.card {
+  background: #222;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 450px;
+}
+button {
+  background: #e50914;
+  color: white;
+  border: 0;
+  padding: 13px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+footer {
+  background: #1b1b1b;
+  text-align: center;
+  padding: 25px;
+  color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">XFLIX</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Welcome to XFLIX</h1>
+  <p>Your entertainment destination</p>
+  <button onclick="verifyAge()">Enter 18+ Area</button>
+</section>
+
+<section class="section" id="about">
+  <div class="card">
+    <h2>Age Verification</h2>
+    <p>This website is intended for adults aged 18 and above.</p>
+    <button onclick="verifyAge()">I am 18+</button>
+    <p id="message"></p>
+  </div>
+</section>
+
+<footer>
+  © 2026 XFLIX. All rights reserved.
+</footer>
+
+<script>
+function verifyAge() {
+  const age = prompt("Enter your age:");
+  if (age !== null && Number(age) >= 18) {
+    document.getElementById("message").innerText =
+      "Age requirement confirmed.";
+  } else {
+    document.getElementById("message").innerText =
+      "Access restricted to adults 18+.";
+  }
+}
+</script>
+
+</body>
+</html>
